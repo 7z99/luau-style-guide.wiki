@@ -1,1 +1,0 @@
-Welcome to another Luau style guide.
